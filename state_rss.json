@@ -1,8 +1,5 @@
 {
   "free_seen_guids": [
-    "Mistmint Haven::TVITPA::e2e7f4ca-03cf-4f35-8301-cf287e9d5757",
-    "Mistmint Haven::TVITPA::f8b02c12-6131-4bad-a4c9-be6c8213bed4",
-    "Mistmint Haven::ATVHE::a4899a01-1658-4b68-a227-623c8dfe4ff3",
     "Mistmint Haven::TVITPA::93dc070a-7ae7-445e-86f6-ca3246a313b2",
     "Mistmint Haven::AMLWC::6fa9284c-74b9-462c-b40d-86e44989395f",
     "Mistmint Haven::TDLBKGC::dcba2c72-a91a-426e-befd-4c110bc54da7",
@@ -499,10 +496,13 @@
     "Mistmint Haven::TVITPA::559e6dd2-f4fe-49f9-8ce7-43fc57c94bb8",
     "Mistmint Haven::HIAFLG::30927246-2f32-4d93-937f-6cfd2b26d6fc",
     "Mistmint Haven::ATBHTLM::8ff0daf8-33dc-414f-9323-7af4531689dc",
-    "Mistmint Haven::TDLBKGC::4813404f-c5c0-4ad1-bac4-b9546bc61737"
+    "Mistmint Haven::TDLBKGC::4813404f-c5c0-4ad1-bac4-b9546bc61737",
+    "Mistmint Haven::WSMSC::5c2ffe80-fc1e-49ea-99da-3c7689aa40f5",
+    "Mistmint Haven::TVITPA::e8684cee-9e96-4941-8ebf-09d67b0509dc",
+    "Mistmint Haven::AMLWC::ac16905c-b17f-47ab-8ef8-f63fc127e3c9"
   ],
-  "free_last_guid": "4813404f-c5c0-4ad1-bac4-b9546bc61737",
-  "last_post_time_free": "2026-12-08T05:00:00+00:00",
+  "free_last_guid": "ac16905c-b17f-47ab-8ef8-f63fc127e3c9",
+  "last_post_time_free": "2026-12-09T05:00:00+00:00",
   "paid_seen_guids": [
     "Mistmint Haven::HIAFLG::efebda09-e2b0-4385-b331-9bd05e8b0c3a",
     "Mistmint Haven::AMLWC::d80b2659-71ea-4dc5-b5f2-d5c7dfbd87ad",
