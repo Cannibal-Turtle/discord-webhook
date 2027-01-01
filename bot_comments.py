@@ -6,6 +6,7 @@ from dateutil import parser as dateparser
 import aiohttp
 from message_context import build_feed_context, entry_get
 from message_renderer import render_message, to_discord_api_payload
+from comment_image import prepare_comment_image
 from guid_state import entry_guid_identity, format_seen_guid, raw_guid_from_entry, seen_guid_identities
 from git_state_commit import commit_state_update
 
@@ -224,7 +225,16 @@ async def main():
             
             payload = to_discord_api_payload(render_message("comments", ctx))
 
-            async with session.post(API_URL, headers=headers, json=payload) as resp:
+            attachment = await asyncio.to_thread(prepare_comment_image, payload)
+            if attachment is not None:
+                form = aiohttp.FormData()
+                form.add_field("payload_json", json.dumps(payload))
+                form.add_field("files[0]", attachment, filename="comment-image.webp",
+                               content_type="image/webp")
+                request = session.post(API_URL, headers={"Authorization": headers["Authorization"]}, data=form)
+            else:
+                request = session.post(API_URL, headers=headers, json=payload)
+            async with request as resp:
                 text = await resp.text()
                 if resp.status in (200, 204):
                     print(f"✅ Sent comment {guid}")
